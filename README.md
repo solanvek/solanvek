@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/stats.svg" width="95%" />
+  <img src="https://raw.githubusercontent.com/solanvek/solanvek/main/docs/stats.svg" width="95%" />
 </p>
 
 <h3 align="center">Learning...</h3>
